@@ -8,3 +8,5 @@ const params = {
 };
 const url = "https://api.open-meteo.com/v1/forecast";
 const responses = await fetchWeatherApi(url, params);
+
+console.log(responses)
