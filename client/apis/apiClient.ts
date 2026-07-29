@@ -28,7 +28,7 @@ for (const response of responses) {
 	const current = response.current()!;
 	
 	// Note: The order of weather variables in the URL query and the indices below need to match!
-	const weatherData = {
+	 const weatherData = {
 		current: {
 			time: new Date((Number(current.time()) + utcOffsetSeconds) * 1000),
 			temperature_2m: current.variables(0)!.value(),
