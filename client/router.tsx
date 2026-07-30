@@ -6,7 +6,7 @@ import {
 
 import App from './components/App'
 import Home from './components/Home'
-import import CityWeather from './components/CityWeather.tsx'
+import CityWeather from './components/CityWeather.tsx'
 
 const routes = createRoutesFromElements(
   <Route path="/" element={<App />}>
