@@ -12,7 +12,7 @@ const routes = createRoutesFromElements(
   <Route path="/" element={<App />}>
     <Route index element={<Home />} />
     <Route path"/components/:id" element={<CityWeather />}
-  </Route>,
+  </Route>
 )
 
 const router = createBrowserRouter(routes)
