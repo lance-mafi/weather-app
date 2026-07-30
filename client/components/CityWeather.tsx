@@ -1,0 +1,46 @@
+import { useParams } from "react-router";
+import { useQuery } from "@tanstack/react-query";
+import { fetchLocalWeather } from "../apis/api";
+import cities from "../data/cities";
+
+
+export default function CityWeather() {
+  const { id } = useParams()
+
+
+  const currentLocation = cities.find(
+  (city) => city.city === id
+ )
+
+  const {
+    data: city,
+    isPending,
+    error,
+  } = useQuery({
+    queryKey: ['city', id],
+    queryFn: () => fetchLocalWeather(Number(currentLocation.lng), Number(currentLocation.lat))
+  })
+
+   if (!currentLocation) {
+    return <p>City not found</p>
+  }
+
+  if(isPending){
+    return (
+      <div>
+        <p>{'Loading.....'}</p>
+      </div>
+    )
+  }
+
+  if(error) return <p>{error.message}</p>
+
+
+  return (
+    <div>
+      <h1>{`${id}`}</h1>
+      <h2>Weather Stats</h2>
+      <p>Current Temp {`${city['current']['temperature_2m']}`}</p>
+    </div>
+  )
+}
