@@ -3,5 +3,5 @@ export interface City {
   lat: string
   lng: string
   country: string
-  population: number
+  population: string
 }

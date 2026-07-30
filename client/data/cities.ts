@@ -1,4 +1,4 @@
-import City from '../models/cities'
+import type { City } from "../../models/cities"
 
 const data: City[] = [
   {
