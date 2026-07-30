@@ -13,6 +13,9 @@ import Home from './components/Home'
 const routes = createRoutesFromElements(
   <Route path="/" element={<App />}>
     <Route index element={<Home />} />
+
+    {/* Waiting on pr */}
+    {/* <Route path"/components/:id" element={<CityWeather />}> */}
   </Route>,
 )
 
