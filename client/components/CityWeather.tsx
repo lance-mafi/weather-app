@@ -5,7 +5,7 @@ import { fetchLocalWeather } from "../apis/api";
 
 export default function CityWeather() {
   const { id } = useParams()
-  
+
 
 
   const {
