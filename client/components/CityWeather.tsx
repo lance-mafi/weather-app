@@ -1,16 +1,12 @@
-import { useParams } from "react-router";
-import { useQuery } from "@tanstack/react-query";
-import { fetchLocalWeather } from "../apis/api";
-import cities from "../data/cities";
-
+import { useParams } from 'react-router'
+import { useQuery } from '@tanstack/react-query'
+import { fetchLocalWeather } from '../apis/api'
+import cities from '../data/cities'
 
 export default function CityWeather() {
   const { id } = useParams()
 
-
-  const currentLocation = cities.find(
-  (city) => city.city === id
- )
+  const currentLocation = cities.find((city) => city.city === id)
 
   const {
     data: city,
@@ -18,14 +14,18 @@ export default function CityWeather() {
     error,
   } = useQuery({
     queryKey: ['city', id],
-    queryFn: () => fetchLocalWeather(Number(currentLocation!.lng), Number(currentLocation!.lat))
+    queryFn: () =>
+      fetchLocalWeather(
+        Number(currentLocation!.lng),
+        Number(currentLocation!.lat),
+      ),
   })
 
-   if (!currentLocation) {
-    return <p>City not found</p>
+  if (!currentLocation) {
+    return <p>City not found</p> //Should this check happen before useQuery?
   }
 
-  if(isPending){
+  if (isPending) {
     return (
       <div>
         <p>{'Loading.....'}</p>
@@ -33,8 +33,7 @@ export default function CityWeather() {
     )
   }
 
-  if(error) return <p>{error.message}</p>
-
+  if (error) return <p>{error.message}</p>
 
   return (
     <div>
