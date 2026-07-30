@@ -1,4 +1,6 @@
-export default [
+import City from '../models/cities'
+
+const data: City[][
   {
     city: 'Auckland',
     lat: '-36.8492',
@@ -21,3 +23,5 @@ export default [
     population: '51100',
   },
 ]
+
+export default data
