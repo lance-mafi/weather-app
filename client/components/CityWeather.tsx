@@ -18,7 +18,7 @@ export default function CityWeather() {
     error,
   } = useQuery({
     queryKey: ['city', id],
-    queryFn: () => fetchLocalWeather(Number(currentLocation.lng), Number(currentLocation.lat))
+    queryFn: () => fetchLocalWeather(Number(currentLocation!.lng), Number(currentLocation!.lat))
   })
 
    if (!currentLocation) {
