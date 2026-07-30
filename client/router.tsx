@@ -6,12 +6,12 @@ import {
 
 import App from './components/App'
 import Home from './components/Home'
-import import CityWeather from './components/CityWeather.tsx'
+import CityWeather from './components/CityWeather'
 
 const routes = createRoutesFromElements(
   <Route path="/" element={<App />}>
     <Route index element={<Home />} />
-    <Route path"/components/:id" element={<CityWeather />}
+    <Route path="/components/:id" element={<CityWeather />} />
   </Route>,
 )
 
