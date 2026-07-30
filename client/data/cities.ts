@@ -1,6 +1,6 @@
 import City from '../models/cities'
 
-const data: City[][
+const data: City[] = [
   {
     city: 'Auckland',
     lat: '-36.8492',
