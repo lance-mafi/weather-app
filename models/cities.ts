@@ -4,4 +4,5 @@ export interface City {
   lng: string
   country: string
   population: string
+  image: string
 }
