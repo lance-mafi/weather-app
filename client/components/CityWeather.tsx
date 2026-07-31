@@ -35,11 +35,22 @@ export default function CityWeather() {
 
   if (error) return <p>{error.message}</p>
 
+  console.log(city)
+
   return (
     <div>
       <h1>{`${id}`}</h1>
       <h2>Weather Stats</h2>
       <p>Current Temp {`${city['current']['temperature_2m']}`}</p>
+      <p>
+        Current Temp: {city['current']['temperature_2m']}{' '}
+        {city['current_units']['temperature_2m']}
+      </p>
+      <p>
+        Wind Speed: {city['current']['wind_speed_10m']}{' '}
+        {city['current_units']['wind_speed_10m']}
+      </p>
+      <p>Last Updated: {city['current']['time'].split('T')[1]}</p>
     </div>
   )
 }
