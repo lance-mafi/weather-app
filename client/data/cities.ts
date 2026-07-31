@@ -7,6 +7,7 @@ const data: City[] = [
     lng: '174.7653',
     country: 'New Zealand',
     population: '1470100',
+    image: 'Auckland.jpg'
   },
   {
     city: 'Wellington',
@@ -14,6 +15,7 @@ const data: City[] = [
     lng: '174.7772',
     country: 'New Zealand',
     population: '216200',
+    image: 'Wellington.jpg'
   },
   {
     city: 'Nelson',
@@ -21,6 +23,7 @@ const data: City[] = [
     lng: '173.2381',
     country: 'New Zealand',
     population: '51100',
+    image: 'Nelson.jpg'
   },
 ]
 
