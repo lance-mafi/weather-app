@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link, Outlet } from 'react-router'
 
 function Home() {
   return (
@@ -13,6 +13,8 @@ function Home() {
       <br />
 
       <Link to="/components/Nelson">Nelson</Link>
+
+      <Outlet />
     </div>
   )
 }
