@@ -41,6 +41,12 @@ export default function CityWeather() {
     <div>
       <h1>{`${id}`}</h1>
 
+      <img
+        className="city-image"
+        src={`/Images/${currentLocation.image}`}
+        alt={`${currentLocation.city} city view`}
+      />
+
       <div className="weather-section">
         <h2>Weather Stats</h2>
 
