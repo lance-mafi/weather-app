@@ -1,0 +1,48 @@
+.app {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.home-page {
+  padding: 20px;
+  text-align: center;
+}
+
+.city-link {
+  display: inline-block;
+  padding: 10px 16px;
+  margin-right: 10px;
+  border: 1px solid black;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.city-link:hover {
+  background-color: black;
+  color: white;
+}
+
+.city-image {
+  width: 100%;
+  max-width: 700px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 10px auto;
+}
+
+.weather-section {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.weather-card {
+  border: 1px solid black;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
