@@ -22,7 +22,7 @@ export default function CityWeather() {
   })
 
   if (!currentLocation) {
-    return <p>City not found</p> //Should this check happen before useQuery?
+    return <p>City not found</p> 
   }
 
   if (isPending) {
