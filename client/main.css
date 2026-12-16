@@ -8,7 +8,8 @@
   text-align: center;
 }
 
-.city-link {
+.city-link,
+.home-link {
   display: inline-block;
   padding: 10px 16px;
   margin-right: 10px;
@@ -17,7 +18,8 @@
   text-decoration: none;
 }
 
-.city-link:hover {
+.city-link:hover,
+.home-link:hover {
   background-color: black;
   color: white;
 }
@@ -45,4 +47,9 @@
   margin-bottom: 15px;
 
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.home-link:focus-visible {
+  outline: 2px solid black;
+  outline-offset: 3px;
 }
