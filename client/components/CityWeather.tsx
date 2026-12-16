@@ -14,15 +14,21 @@ export default function CityWeather() {
     error,
   } = useQuery({
     queryKey: ['city', id],
-    queryFn: () =>
-      fetchLocalWeather(
+    enabled: Boolean(currentLocation),
+    queryFn: () => {
+      if (!currentLocation) {
+        throw new Error('City not found')
+      }
+
+      return fetchLocalWeather(
         Number(currentLocation!.lng),
         Number(currentLocation!.lat),
-      ),
+      )
+    },
   })
 
   if (!currentLocation) {
-    return <p>City not found</p> 
+    return <p>City not found</p>
   }
 
   if (isPending) {
@@ -34,8 +40,6 @@ export default function CityWeather() {
   }
 
   if (error) return <p>{error.message}</p>
-
-  console.log(city)
 
   return (
     <div>
